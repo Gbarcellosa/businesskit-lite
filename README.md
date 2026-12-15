@@ -15,7 +15,6 @@ de sistema e sem complicação.
 | `montar_planilha.py` | Script que gera a planilha v1.0 do zero (com os dados fictícios) |
 | `gerar_relatorio.py` | Script de **portfólio** que lê a planilha e gera um relatório consolidado |
 | `Relatorio_BusinessKit.xlsx` | Relatório gerado pelo script a partir dos dados fictícios |
-| `BusinessKit_Lite_Demo.xlsx` | Demo antiga, mantida só como referência histórica — não use para controlar negócio de verdade |
 
 ## Como a v1.0 funciona
 
